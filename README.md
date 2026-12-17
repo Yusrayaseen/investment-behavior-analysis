@@ -2,7 +2,6 @@
 
 Cleaning a small investor survey (40 responses, 24 attributes) with pandas and exploring it through two interactive Power BI dashboards.
 
-Programming for Artificial Intelligence Lab (AIL-202), Bahria University, Karachi Campus.
 
 ## Dashboards
 
